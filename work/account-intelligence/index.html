@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Account intelligence</title><style>
+*{box-sizing:border-box}body{background:#eff2f6;color:#13263b;font:16px/1.5 'Segoe UI',sans-serif;margin:0}main{max-width:1100px;margin:auto;padding:40px 5%}h1{font-size:clamp(36px,5vw,64px);line-height:1;margin:20px 0;letter-spacing:-.055em}nav{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0}section,article{background:white;padding:22px;border-radius:18px}section{flex:1;min-width:155px;color:#536379}strong{display:block;font-size:32px;color:#142338;letter-spacing:-1px}article{margin-bottom:20px}h2{font-size:21px;margin:0 0 18px}.row{display:grid;grid-template-columns:160px 1fr 100px;gap:14px;align-items:center;padding:5px 0;font-size:14px}.row div{background:#edf1f5;border-radius:5px}.row i{display:block;height:16px;border-radius:5px}.row b{text-align:right;font-variant-numeric:tabular-nums}small{font-weight:bold;letter-spacing:.08em}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:right;padding:9px;border-bottom:1px solid #e0e6eb}td:first-child,th:first-child{text-align:left}summary{cursor:pointer}p{max-width:76ch}input{font:inherit;padding:8px;border:1px solid #bdc9d2;border-radius:8px;max-width:100%}@media(max-width:600px){main{padding:24px 4%}.row{grid-template-columns:95px 1fr 76px;gap:5px;font-size:12px}article,section{padding:14px}strong{font-size:25px}section{min-width:130px}}
+</style><main>
+<small style="color:#266a50">ANALYSIS / SYNTHETIC DATA</small><h1>Account intelligence</h1><p>Which accounts contribute most within their region?</p>
+<nav><section>Billed<strong>$756,216.00</strong></section><section>Shortlist<strong>9</strong></section><section>Share of sales<strong>14.6%</strong></section></nav><article><h2>Top accounts by revenue ($)</h2><div class="row"><span>East / 66</span><div><i style="width:94.48%;background:#266a50"></i></div><b>13,157.00</b></div><div class="row"><span>East / 27</span><div><i style="width:80.86%;background:#266a50"></i></div><b>11,260.00</b></div><div class="row"><span>East / 72</span><div><i style="width:80.48%;background:#266a50"></i></div><b>11,208.00</b></div><div class="row"><span>South / 86</span><div><i style="width:100.00%;background:#266a50"></i></div><b>13,926.00</b></div><div class="row"><span>South / 47</span><div><i style="width:93.82%;background:#266a50"></i></div><b>13,065.00</b></div><div class="row"><span>South / 83</span><div><i style="width:83.14%;background:#266a50"></i></div><b>11,578.00</b></div><div class="row"><span>West / 40</span><div><i style="width:92.40%;background:#266a50"></i></div><b>12,868.00</b></div><div class="row"><span>West / 76</span><div><i style="width:88.35%;background:#266a50"></i></div><b>12,303.00</b></div><div class="row"><span>West / 64</span><div><i style="width:80.32%;background:#266a50"></i></div><b>11,186.00</b></div><p>Account 86 leads the shortlist. Compare regional concentration before assigning account coverage.</p></article>
+<article><h2>Method and limits</h2>Primary keys separate accounts from invoices. Aggregating invoices before ranking avoids double counting. ROW_NUMBER breaks ties by ID. Share is measured against all regional revenue.</article>
+<article><h2>Results</h2><input aria-label="Filter rows" oninput="filterRows(this.value)" placeholder="Filter table"><div style="overflow:auto"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>region</th>
+      <th>account</th>
+      <th>revenue</th>
+      <th>position</th>
+      <th>share_pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>East</td>
+      <td>66</td>
+      <td>13157</td>
+      <td>1</td>
+      <td>5.04</td>
+    </tr>
+    <tr>
+      <td>East</td>
+      <td>27</td>
+      <td>11260</td>
+      <td>2</td>
+      <td>4.31</td>
+    </tr>
+    <tr>
+      <td>East</td>
+      <td>72</td>
+      <td>11208</td>
+      <td>3</td>
+      <td>4.29</td>
+    </tr>
+    <tr>
+      <td>South</td>
+      <td>86</td>
+      <td>13926</td>
+      <td>1</td>
+      <td>5.65</td>
+    </tr>
+    <tr>
+      <td>South</td>
+      <td>47</td>
+      <td>13065</td>
+      <td>2</td>
+      <td>5.30</td>
+    </tr>
+    <tr>
+      <td>South</td>
+      <td>83</td>
+      <td>11578</td>
+      <td>3</td>
+      <td>4.69</td>
+    </tr>
+    <tr>
+      <td>West</td>
+      <td>40</td>
+      <td>12868</td>
+      <td>1</td>
+      <td>5.18</td>
+    </tr>
+    <tr>
+      <td>West</td>
+      <td>76</td>
+      <td>12303</td>
+      <td>2</td>
+      <td>4.95</td>
+    </tr>
+    <tr>
+      <td>West</td>
+      <td>64</td>
+      <td>11186</td>
+      <td>3</td>
+      <td>4.50</td>
+    </tr>
+  </tbody>
+</table></div></article></main><script>function filterRows(q){for(const r of document.querySelectorAll('tbody tr'))r.hidden=!r.textContent.toLowerCase().includes(q.toLowerCase())}</script></html>

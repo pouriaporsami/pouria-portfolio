@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Event quality</title><style>
+*{box-sizing:border-box}body{background:#eff2f6;color:#13263b;font:16px/1.5 'Segoe UI',sans-serif;margin:0}main{max-width:1100px;margin:auto;padding:40px 5%}h1{font-size:clamp(36px,5vw,64px);line-height:1;margin:20px 0;letter-spacing:-.055em}nav{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0}section,article{background:white;padding:22px;border-radius:18px}section{flex:1;min-width:155px;color:#536379}strong{display:block;font-size:32px;color:#142338;letter-spacing:-1px}article{margin-bottom:20px}h2{font-size:21px;margin:0 0 18px}.row{display:grid;grid-template-columns:160px 1fr 100px;gap:14px;align-items:center;padding:5px 0;font-size:14px}.row div{background:#edf1f5;border-radius:5px}.row i{display:block;height:16px;border-radius:5px}.row b{text-align:right;font-variant-numeric:tabular-nums}small{font-weight:bold;letter-spacing:.08em}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:right;padding:9px;border-bottom:1px solid #e0e6eb}td:first-child,th:first-child{text-align:left}summary{cursor:pointer}p{max-width:76ch}input{font:inherit;padding:8px;border:1px solid #bdc9d2;border-radius:8px;max-width:100%}@media(max-width:600px){main{padding:24px 4%}.row{grid-template-columns:95px 1fr 76px;gap:5px;font-size:12px}article,section{padding:14px}strong{font-size:25px}section{min-width:130px}}
+</style><main>
+<small style="color:#a34024">ANALYSIS / SYNTHETIC DATA</small><h1>Event quality</h1><p>How many valid, unique checkout events reach the reporting table?</p>
+<nav><section>Input<strong>1024</strong></section><section>Loaded<strong>1000</strong></section><section>Rejected<strong>24</strong></section></nav><article><h2>Valid events by source</h2><div class="row"><span>app</span><div><i style="width:100.00%;background:#a34024"></i></div><b>339.00</b></div><div class="row"><span>store</span><div><i style="width:98.53%;background:#a34024"></i></div><b>334.00</b></div><div class="row"><span>web</span><div><i style="width:96.46%;background:#a34024"></i></div><b>327.00</b></div><p>24 records require review. See quarantine.json for line numbers and reasons. Replay the feed to verify idempotence.</p></article>
+<article><h2>Method and limits</h2>The input is a reproducible JSONL feed. Invalid IDs, channels and nonpositive cent amounts are quarantined. First valid occurrence wins. Each run replaces the snapshot in a transaction.</article>
+<article><h2>Results</h2><input aria-label="Filter rows" oninput="filterRows(this.value)" placeholder="Filter table"><div style="overflow:auto"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>channel</th>
+      <th>events</th>
+      <th>value_usd</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>app</td>
+      <td>339</td>
+      <td>29878.66</td>
+    </tr>
+    <tr>
+      <td>store</td>
+      <td>334</td>
+      <td>30376.25</td>
+    </tr>
+    <tr>
+      <td>web</td>
+      <td>327</td>
+      <td>29734.88</td>
+    </tr>
+  </tbody>
+</table></div></article></main><script>function filterRows(q){for(const r of document.querySelectorAll('tbody tr'))r.hidden=!r.textContent.toLowerCase().includes(q.toLowerCase())}</script></html>

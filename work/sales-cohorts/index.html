@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Store economics</title><style>
+*{box-sizing:border-box}body{background:#eff2f6;color:#13263b;font:16px/1.5 'Segoe UI',sans-serif;margin:0}main{max-width:1100px;margin:auto;padding:40px 5%}h1{font-size:clamp(36px,5vw,64px);line-height:1;margin:20px 0;letter-spacing:-.055em}nav{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0}section,article{background:white;padding:22px;border-radius:18px}section{flex:1;min-width:155px;color:#536379}strong{display:block;font-size:32px;color:#142338;letter-spacing:-1px}article{margin-bottom:20px}h2{font-size:21px;margin:0 0 18px}.row{display:grid;grid-template-columns:160px 1fr 100px;gap:14px;align-items:center;padding:5px 0;font-size:14px}.row div{background:#edf1f5;border-radius:5px}.row i{display:block;height:16px;border-radius:5px}.row b{text-align:right;font-variant-numeric:tabular-nums}small{font-weight:bold;letter-spacing:.08em}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:right;padding:9px;border-bottom:1px solid #e0e6eb}td:first-child,th:first-child{text-align:left}summary{cursor:pointer}p{max-width:76ch}input{font:inherit;padding:8px;border:1px solid #bdc9d2;border-radius:8px;max-width:100%}@media(max-width:600px){main{padding:24px 4%}.row{grid-template-columns:95px 1fr 76px;gap:5px;font-size:12px}article,section{padding:14px}strong{font-size:25px}section{min-width:130px}}
+</style><main>
+<small style="color:#0b6655">ANALYSIS / SYNTHETIC DATA</small><h1>Store economics</h1><p>Which category earns the most gross profit, and how much repeat buying is there?</p>
+<nav><section>Revenue<strong>$363,250.00</strong></section><section>Gross profit<strong>$104,772.00</strong></section><section>Repeat buyers<strong>435 / 543</strong></section></nav><article><h2>Gross profit by category ($)</h2><div class="row"><span>Outdoor</span><div><i style="width:100.00%;background:#0b6655"></i></div><b>34,140.00</b></div><div class="row"><span>Kitchen</span><div><i style="width:77.61%;background:#0b6655"></i></div><b>26,496.00</b></div><div class="row"><span>Audio</span><div><i style="width:73.88%;background:#0b6655"></i></div><b>25,224.00</b></div><div class="row"><span>Office</span><div><i style="width:55.40%;background:#0b6655"></i></div><b>18,912.00</b></div><p>Outdoor leads on gross profit. Compare its unit margin with the revenue leader before changing the product mix.</p></article>
+<article><h2>Method and limits</h2>One row represents one order. Repeat buyers have two or more orders across any category. No returns, taxes or overhead are modelled.</article>
+<article><h2>Results</h2><input aria-label="Filter rows" oninput="filterRows(this.value)" placeholder="Filter table"><div style="overflow:auto"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>category</th>
+      <th>orders</th>
+      <th>buyers</th>
+      <th>revenue</th>
+      <th>profit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Outdoor</td>
+      <td>390</td>
+      <td>300</td>
+      <td>108110</td>
+      <td>34140</td>
+    </tr>
+    <tr>
+      <td>Kitchen</td>
+      <td>361</td>
+      <td>258</td>
+      <td>60720</td>
+      <td>26496</td>
+    </tr>
+    <tr>
+      <td>Audio</td>
+      <td>354</td>
+      <td>263</td>
+      <td>147140</td>
+      <td>25224</td>
+    </tr>
+    <tr>
+      <td>Office</td>
+      <td>395</td>
+      <td>296</td>
+      <td>47280</td>
+      <td>18912</td>
+    </tr>
+  </tbody>
+</table></div></article></main><script>function filterRows(q){for(const r of document.querySelectorAll('tbody tr'))r.hidden=!r.textContent.toLowerCase().includes(q.toLowerCase())}</script></html>

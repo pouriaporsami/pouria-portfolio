@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Workforce exits</title><style>
+*{box-sizing:border-box}body{background:#eff2f6;color:#13263b;font:16px/1.5 'Segoe UI',sans-serif;margin:0}main{max-width:1100px;margin:auto;padding:40px 5%}h1{font-size:clamp(36px,5vw,64px);line-height:1;margin:20px 0;letter-spacing:-.055em}nav{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0}section,article{background:white;padding:22px;border-radius:18px}section{flex:1;min-width:155px;color:#536379}strong{display:block;font-size:32px;color:#142338;letter-spacing:-1px}article{margin-bottom:20px}h2{font-size:21px;margin:0 0 18px}.row{display:grid;grid-template-columns:160px 1fr 100px;gap:14px;align-items:center;padding:5px 0;font-size:14px}.row div{background:#edf1f5;border-radius:5px}.row i{display:block;height:16px;border-radius:5px}.row b{text-align:right;font-variant-numeric:tabular-nums}small{font-weight:bold;letter-spacing:.08em}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:right;padding:9px;border-bottom:1px solid #e0e6eb}td:first-child,th:first-child{text-align:left}summary{cursor:pointer}p{max-width:76ch}input{font:inherit;padding:8px;border:1px solid #bdc9d2;border-radius:8px;max-width:100%}@media(max-width:600px){main{padding:24px 4%}.row{grid-template-columns:95px 1fr 76px;gap:5px;font-size:12px}article,section{padding:14px}strong{font-size:25px}section{min-width:130px}}
+</style><main>
+<small style="color:#984743">ANALYSIS / SYNTHETIC DATA</small><h1>Workforce exits</h1><p>Which departments show the largest difference in exit rates by overtime status?</p>
+<nav><section>Cohort<strong>1200</strong></section><section>Exits<strong>148</strong></section><section>Exit rate<strong>12.3%</strong></section></nav><article><h2>Exits as a share of cohort (%)</h2><div class="row"><span>Operations / No</span><div><i style="width:33.70%;background:#984743"></i></div><b>7.73</b></div><div class="row"><span>Operations / Yes</span><div><i style="width:78.25%;background:#984743"></i></div><b>17.95</b></div><div class="row"><span>Product / No</span><div><i style="width:33.91%;background:#984743"></i></div><b>7.78</b></div><div class="row"><span>Product / Yes</span><div><i style="width:100.00%;background:#984743"></i></div><b>22.94</b></div><div class="row"><span>Sales / No</span><div><i style="width:36.14%;background:#984743"></i></div><b>8.29</b></div><div class="row"><span>Sales / Yes</span><div><i style="width:92.20%;background:#984743"></i></div><b>21.15</b></div><div class="row"><span>Support / No</span><div><i style="width:42.68%;background:#984743"></i></div><b>9.79</b></div><div class="row"><span>Support / Yes</span><div><i style="width:63.43%;background:#984743"></i></div><b>14.55</b></div><p>Product has the largest overtime gap (15.2 percentage points). Check team mix and sample sizes before investigating further.</p></article>
+<article><h2>Method and limits</h2>A fixed cohort of employees is followed for one year. Overtime is a synthetic flag measured at entry. Group differences are descriptive and cannot support personnel decisions.</article>
+<article><h2>Results</h2><input aria-label="Filter rows" oninput="filterRows(this.value)" placeholder="Filter table"><div style="overflow:auto"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>department</th>
+      <th>overtime</th>
+      <th>employees</th>
+      <th>exits</th>
+      <th>exit_pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Operations</td>
+      <td>No</td>
+      <td>181</td>
+      <td>14</td>
+      <td>7.73</td>
+    </tr>
+    <tr>
+      <td>Operations</td>
+      <td>Yes</td>
+      <td>117</td>
+      <td>21</td>
+      <td>17.95</td>
+    </tr>
+    <tr>
+      <td>Product</td>
+      <td>No</td>
+      <td>180</td>
+      <td>14</td>
+      <td>7.78</td>
+    </tr>
+    <tr>
+      <td>Product</td>
+      <td>Yes</td>
+      <td>109</td>
+      <td>25</td>
+      <td>22.94</td>
+    </tr>
+    <tr>
+      <td>Sales</td>
+      <td>No</td>
+      <td>205</td>
+      <td>17</td>
+      <td>8.29</td>
+    </tr>
+    <tr>
+      <td>Sales</td>
+      <td>Yes</td>
+      <td>104</td>
+      <td>22</td>
+      <td>21.15</td>
+    </tr>
+    <tr>
+      <td>Support</td>
+      <td>No</td>
+      <td>194</td>
+      <td>19</td>
+      <td>9.79</td>
+    </tr>
+    <tr>
+      <td>Support</td>
+      <td>Yes</td>
+      <td>110</td>
+      <td>16</td>
+      <td>14.55</td>
+    </tr>
+  </tbody>
+</table></div></article></main><script>function filterRows(q){for(const r of document.querySelectorAll('tbody tr'))r.hidden=!r.textContent.toLowerCase().includes(q.toLowerCase())}</script></html>

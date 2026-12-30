@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pouria Poursami Haghani | Front-end developer in Tehran</title>
+<meta name="description" content="React and Next.js development, interactive UX case studies and reproducible analytics projects by Pouria Poursami Haghani.">
+<meta property="og:title" content="Pouria Poursami Haghani — Selected work">
+<meta property="og:description" content="Explore front-end applications, interface prototypes and data reports.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7f1;color:#182422;font:16px/1.55 'Segoe UI',Arial,sans-serif}
+main{max-width:1320px;margin:auto;padding:0 5%}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:5px}
+header,nav,.actions,.filters,footer,.pair{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header{padding:24px 0;border-bottom:1px solid #bec7bd}header b{letter-spacing:-1px;font-size:19px}header b:before{content:'';display:inline-block;margin-right:10px;width:15px;height:15px;background:#186553;border-radius:50% 50% 0 50%}
+nav a{text-decoration:none;font-size:15px}
+.intro{display:grid;grid-template-columns:1.5fr 1fr;gap:4%;padding:56px 0;align-items:center}
+h1,h2,h3,p{margin:0}h1{font:normal clamp(54px,7.4vw,110px)/.94 Georgia,serif;letter-spacing:-.065em}em{color:#146150}
+.intro p{color:#3e514a;max-width:44ch;font-size:18px}.actions{margin-top:22px;justify-content:flex-start}.contact,button{font:600 15px 'Segoe UI',sans-serif;color:inherit;border:1px solid #b9c2b8;border-radius:40px;background:transparent;padding:12px 20px;text-decoration:none;cursor:pointer}.contact,button[aria-pressed=true]{background:#173e34;color:white;border-color:#173e34}.filters{border-top:1px solid #bec7bd;padding:22px 0}.filters div{display:flex;gap:8px}h2{font-size:25px;letter-spacing:-1px}
+#work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 26px;margin-bottom:60px}.project{animation:appear .32s ease-out}.project>a{display:block;text-decoration:none}.frame{aspect-ratio:1.6;overflow:hidden;background:#deded1;padding:5% 6% 0;border-radius:18px}.project:nth-child(4n+2) .frame{background:#c7d9d9}.project:nth-child(4n+3) .frame{background:#e6d1b9}.project:nth-child(4n) .frame{background:#d7d4e7}img{width:100%;display:block;border-radius:8px 8px 0 0;box-shadow:0 5px 24px #1232;transition:transform .4s}
+.project a:hover img{transform:translateY(-5px) scale(1.025)}.pair{padding:13px 0 5px}h3{font-size:24px;letter-spacing:-.8px}.project p,small{color:#52615a}small{font-size:14px}.project p{margin:4px 0 8px}.project a.source{font-size:14px;color:#175746}
+footer{border-top:1px solid #bec7bd;padding:35px 0 58px}.note{font-size:14px;max-width:62ch;color:#486056}
+@keyframes appear{from{opacity:.2;transform:translateY(6px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:760px){.intro,#work{grid-template-columns:1fr}.intro{padding:32px 0;gap:22px}.intro p{font-size:16px}header{gap:8px}nav{gap:15px}.filters div{gap:6px}button,.contact{padding:11px 15px}.project p{font-size:15px}.frame{border-radius:12px}.pair{gap:3px}h1{font-size:clamp(44px,11.5vw,76px)}}
+</style></head>
+<body><main>
+<header><b>Pouria Poursami Haghani</b><nav><a href="#projects">Work</a><a href="https://github.com/pouriaporsami">GitHub ↗</a><a href="https://www.linkedin.com/in/pouria-porsami-183911231">LinkedIn ↗</a></nav></header>
+<section class="intro"><h1>Front-end<br><em>developer.</em></h1><div><p>I'm Pouria, a developer based in Tehran. I build responsive interfaces with React, Next.js and TypeScript. My design and data projects explore how people use those interfaces.</p>
+<div class="actions"><a class="contact" href="https://www.linkedin.com/in/pouria-porsami-183911231">Get in touch ↗</a><a id="resume" href="mailto:pouriaporsami@gmail.com?subject=Front-end%20resume">Request résumé</a></div></div></section>
+<div class="filters" id="projects"><h2>Selected work</h2><div role="group" aria-label="Discipline"><button>Front-end</button><button>Design</button><button>Data</button></div></div>
+<div id="work"></div><noscript>Enable JavaScript to filter the project gallery.</noscript>
+<footer><p class="note">AI-assisted portfolio work. Design concepts use hypothetical personas. The analytics reports use synthetic data. All transactions and bookings are simulated.</p><a href="#">Back to top ↑</a></footer></main>
+<script>
+const catalog=[
+  {
+    "slug": "folio-press",
+    "title": "Folio Press",
+    "desc": "Browse an independent poster shop and assemble a print order.",
+    "tag": "Next.js · React · TypeScript",
+    "group": "Front-end",
+    "page": "demo.html"
+  },
+  {
+    "slug": "orbit-metrics",
+    "title": "Orbit Metrics",
+    "desc": "Compare subscription revenue and customer activity by segment.",
+    "tag": "React · Tailwind CSS · TypeScript",
+    "group": "Front-end",
+    "page": "demo.html"
+  },
+  {
+    "slug": "wayline-rides",
+    "title": "Wayline",
+    "desc": "Estimate a London ride before choosing a car and payment method.",
+    "tag": "React · TypeScript · OpenStreetMap",
+    "group": "Front-end",
+    "page": "demo.html"
+  },
+  {
+    "slug": "northlight-homes",
+    "title": "Northlight",
+    "desc": "Shortlist apartments by district, monthly rent and bedroom count.",
+    "tag": "Next.js · TypeScript · SEO",
+    "group": "Front-end",
+    "page": "demo.html"
+  },
+  {
+    "slug": "relay-board",
+    "title": "Relay",
+    "desc": "Move work from planning to delivery on a persistent Kanban board.",
+    "tag": "React · Drag and Drop · Local Storage",
+    "group": "Front-end",
+    "page": "demo.html"
+  },
+  {
+    "slug": "thread-desk",
+    "title": "Thread Desk",
+    "desc": "Organize local conversations and try an optional model endpoint.",
+    "tag": "React · TypeScript · Fetch API",
+    "group": "Front-end",
+    "page": "demo.html"
+  },
+  {
+    "slug": "mint-ledger",
+    "title": "Mint Ledger",
+    "desc": "Track spending against a monthly limit and inspect the category mix.",
+    "tag": "React · TypeScript · Local Storage",
+    "group": "Front-end",
+    "page": "demo.html"
+  },
+  {
+    "slug": "curb-pickup",
+    "title": "Curb",
+    "desc": "Show the door number before asking for a car. Keep the meeting point visible when the rider compares fares.",
+    "tag": "Ride booking",
+    "group": "Design",
+    "page": "index.html"
+  },
+  {
+    "slug": "forma-shop",
+    "title": "Forma",
+    "desc": "Keep dimensions beside the price, allow a search before selection, and confirm the exact product in the cart.",
+    "tag": "Mobile commerce",
+    "group": "Design",
+    "page": "index.html"
+  },
+  {
+    "slug": "vault-spaces",
+    "title": "Vault",
+    "desc": "Show spendable cash beside the reserved balance and preview the remaining amount before moving funds.",
+    "tag": "Personal banking",
+    "group": "Design",
+    "page": "index.html"
+  },
+  {
+    "slug": "linden-care",
+    "title": "Linden",
+    "desc": "Pair each appointment with a named clinician and show the visit format and time zone at review.",
+    "tag": "Appointment booking",
+    "group": "Design",
+    "page": "index.html"
+  },
+  {
+    "slug": "scope-access",
+    "title": "Scope",
+    "desc": "Default to read access and name the affected workspace again on the confirmation screen.",
+    "tag": "SaaS administration",
+    "group": "Design",
+    "page": "index.html"
+  },
+  {
+    "slug": "roam-stays",
+    "title": "Roam",
+    "desc": "Show the full stay price before confirmation and keep cancellation terms next to the rate.",
+    "tag": "Travel booking",
+    "group": "Design",
+    "page": "index.html"
+  },
+  {
+    "slug": "sales-cohorts",
+    "title": "Store economics",
+    "desc": "Which category earns the most gross profit, and how much repeat buying is there?",
+    "tag": "Python · SQL · Synthetic data",
+    "group": "Data",
+    "page": "index.html"
+  },
+  {
+    "slug": "retention-lab",
+    "title": "Customer retention",
+    "desc": "Can prior usage identify subscribers at risk of leaving?",
+    "tag": "Python · NumPy · Synthetic data",
+    "group": "Data",
+    "page": "index.html"
+  },
+  {
+    "slug": "margin-review",
+    "title": "Operating performance",
+    "desc": "When does revenue growth translate into operating profit?",
+    "tag": "Python · SQL · Synthetic data",
+    "group": "Data",
+    "page": "index.html"
+  },
+  {
+    "slug": "people-patterns",
+    "title": "Workforce exits",
+    "desc": "Which departments show the largest difference in exit rates by overtime status?",
+    "tag": "Python · SQL · Synthetic data",
+    "group": "Data",
+    "page": "index.html"
+  },
+  {
+    "slug": "campaign-compass",
+    "title": "Campaign efficiency",
+    "desc": "Which channel delivers the highest return after campaign spend?",
+    "tag": "Python · SQL · Synthetic data",
+    "group": "Data",
+    "page": "index.html"
+  },
+  {
+    "slug": "weekly-demand",
+    "title": "Retail demand",
+    "desc": "Can a weekday and trend model outperform a seven-day benchmark?",
+    "tag": "Python · NumPy · Synthetic data",
+    "group": "Data",
+    "page": "index.html"
+  },
+  {
+    "slug": "account-intelligence",
+    "title": "Account intelligence",
+    "desc": "Which accounts contribute most within their region?",
+    "tag": "Python · SQL · Synthetic data",
+    "group": "Data",
+    "page": "index.html"
+  },
+  {
+    "slug": "event-pipeline",
+    "title": "Event quality",
+    "desc": "How many valid, unique checkout events reach the reporting table?",
+    "tag": "Python · SQL · Synthetic data",
+    "group": "Data",
+    "page": "index.html"
+  }
+];
+const published={}; // Map project slugs to GitHub URLs after publication.
+const resumes={}; // Add approved relative PDF paths keyed by discipline.
+function show(group){
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===group)))
+ const resume=document.querySelector('#resume')
+ resume.href=resumes[group]||'mailto:pouriaporsami@gmail.com?subject='+encodeURIComponent(group+' resume request')
+ resume.textContent=resumes[group]?'View résumé':'Request résumé'
+ document.querySelector('#work').innerHTML=catalog.filter(x=>x.group===group).map((x,i)=>
+ `<article class="project"><a href="work/${x.slug}/${x.page}"><div class="frame"><img loading="${i<2?'eager':'lazy'}" src="work/${x.slug}/preview.png" alt="${x.title} interface"></div><div class="pair"><h3>${x.title} ↗</h3><small>${x.tag}</small></div><p>${x.desc}</p></a>${published[x.slug]?'<a class="source" href="'+published[x.slug]+'">Source on GitHub ↗</a>':''}</article>`).join('')
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{show(b.textContent);history.replaceState(null,'','#'+b.textContent)})
+show(['Front-end','Design','Data'].find(g=>'#'+g===location.hash)||'Front-end')
+</script></body></html>

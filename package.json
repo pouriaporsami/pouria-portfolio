@@ -1,0 +1,10 @@
+{
+  "name": "pouria-portfolio",
+  "private": true,
+  "scripts": {
+    "test": "node smoke.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.55.0"
+  }
+}
