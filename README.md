@@ -8,7 +8,11 @@ Explore work by discipline and open the corresponding demos.
 
 Open index.html in a browser. Keep the work folder beside it. Optional local server: python -m http.server 8000 --bind 127.0.0.1.
 
-Set the published map in index.html only after verifying each repository. The default résumé action opens an email request. Add approved PDF paths in resumes only after explicit permission. Keep the entire work tree when publishing.
+Live site: https://pouriaporsami.github.io/pouria-portfolio/
+
+Each project card links to its GitHub repository. The résumé button opens resume.pdf.
+
+Keep the entire work tree when publishing.
 
 ## Implementation
 

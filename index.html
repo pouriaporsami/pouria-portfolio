@@ -23,7 +23,7 @@ footer{border-top:1px solid #bec7bd;padding:35px 0 58px}.note{font-size:14px;max
 <body><main>
 <header><b>Pouria Poursami Haghani</b><nav><a href="#projects">Work</a><a href="https://github.com/pouriaporsami">GitHub ↗</a><a href="https://www.linkedin.com/in/pouria-porsami-183911231">LinkedIn ↗</a></nav></header>
 <section class="intro"><h1>Front-end<br><em>developer.</em></h1><div><p>I'm Pouria, a developer based in Tehran. I build responsive interfaces with React, Next.js and TypeScript. My design and data projects explore how people use those interfaces.</p>
-<div class="actions"><a class="contact" href="https://www.linkedin.com/in/pouria-porsami-183911231">Get in touch ↗</a><a id="resume" href="mailto:pouriaporsami@gmail.com?subject=Front-end%20resume">Request résumé</a></div></div></section>
+<div class="actions"><a class="contact" href="https://www.linkedin.com/in/pouria-porsami-183911231">Get in touch ↗</a><a id="resume" href="resume.pdf">View résumé</a></div></div></section>
 <div class="filters" id="projects"><h2>Selected work</h2><div role="group" aria-label="Discipline"><button>Front-end</button><button>Design</button><button>Data</button></div></div>
 <div id="work"></div><noscript>Enable JavaScript to filter the project gallery.</noscript>
 <footer><p class="note">AI-assisted portfolio work. Design concepts use hypothetical personas. The analytics reports use synthetic data. All transactions and bookings are simulated.</p><a href="#">Back to top ↑</a></footer></main>
@@ -198,8 +198,8 @@ const catalog=[
     "page": "index.html"
   }
 ];
-const published={}; // Map project slugs to GitHub URLs after publication.
-const resumes={}; // Add approved relative PDF paths keyed by discipline.
+const published={"folio-press":"https://github.com/pouriaporsami/folio-press","orbit-metrics":"https://github.com/pouriaporsami/orbit-metrics","wayline-rides":"https://github.com/pouriaporsami/wayline-rides","northlight-homes":"https://github.com/pouriaporsami/northlight-homes","relay-board":"https://github.com/pouriaporsami/relay-board","thread-desk":"https://github.com/pouriaporsami/thread-desk","mint-ledger":"https://github.com/pouriaporsami/mint-ledger","curb-pickup":"https://github.com/pouriaporsami/curb-pickup","forma-shop":"https://github.com/pouriaporsami/forma-shop","vault-spaces":"https://github.com/pouriaporsami/vault-spaces","linden-care":"https://github.com/pouriaporsami/linden-care","scope-access":"https://github.com/pouriaporsami/scope-access","roam-stays":"https://github.com/pouriaporsami/roam-stays","sales-cohorts":"https://github.com/pouriaporsami/sales-cohorts","retention-lab":"https://github.com/pouriaporsami/retention-lab","margin-review":"https://github.com/pouriaporsami/margin-review","people-patterns":"https://github.com/pouriaporsami/people-patterns","campaign-compass":"https://github.com/pouriaporsami/campaign-compass","weekly-demand":"https://github.com/pouriaporsami/weekly-demand","account-intelligence":"https://github.com/pouriaporsami/account-intelligence","event-pipeline":"https://github.com/pouriaporsami/event-pipeline"};
+const resumes={"Front-end":"resume.pdf","Design":"resume.pdf","Data":"resume.pdf"};
 function show(group){
  document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===group)))
  const resume=document.querySelector('#resume')
